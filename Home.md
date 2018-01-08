@@ -1,4 +1,4 @@
-I'm James Zhang. I'm interested in this class because I love making things and getting hands on. 
+I'm James Zhang. I'm interested in this class because I love making things.
 
 
 [link](www.wra.net)
