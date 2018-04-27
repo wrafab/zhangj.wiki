@@ -1,1 +1,1 @@
-Soldering
+Soldering is a way of connecting two components on a circuit board. To solder, you would use the soldering iron to heat up this wire made up of tin and copper. The solder melts and hardens again but when it hardens, it connects the component and the board. 
