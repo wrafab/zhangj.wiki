@@ -1,1 +1,1 @@
-Arduino
+After we learnt basic electronics, we move on to Arduinos. An Arduino is a microcontroller platform that is easy to use for electronics projects. It has various pinholes so we can plug a pin in each and have the Arduino control the current through it. each of us got a basic Arduino kit filled with little projects and here are mine:
