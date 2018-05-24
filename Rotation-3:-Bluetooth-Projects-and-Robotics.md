@@ -6,3 +6,9 @@ Bluetooth consumes more power and transmits farther and with more data.It is sui
 
 
 Usually the central is what you connect the device to and the peripheral is the device. the central wants data while the peripheral provides them. 
+
+Here is the remote control robot I made:
+![](https://github.com/wrafab/zhangj/blob/master/IMG_9919.jpg)
+![](https://github.com/wrafab/zhangj/blob/master/IMG_9920.jpg)
+![](https://github.com/wrafab/zhangj/blob/master/IMG_9921.jpg)
+![](https://github.com/wrafab/zhangj/blob/master/IMG_9922.jpg)
